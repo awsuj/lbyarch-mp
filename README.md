@@ -55,5 +55,5 @@ Across all tested input sizes, the handwritten **x86-64 assembly kernel (`distan
 
 ---
 
-## Demo Video (5–10 Minutes)
+## Demo Video
 - **Video Link:** `https://drive.google.com/file/d/1Ghm6Z5jGMzFWWJkaM2HqnhUUvlJ96l0x/view?usp=sharing`
