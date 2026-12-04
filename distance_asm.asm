@@ -1,6 +1,7 @@
 section .text
 global distance_asm
 
+; Parameters: 
 ; void distance_asm(size_t n, const double* X1, const double* X2,
 ;                   const double* Y1, const double* Y2, double* Z)
 ;
@@ -9,7 +10,7 @@ global distance_asm
 ;   rdx        = X1
 ;   r8         = X2
 ;   r9         = Y1
-;   [rsp + 40] = Y2  (8-byte return addr + 32-byte shadow space)
+;   [rsp + 40] = Y2  (8 byte return addr + 32 byte shadow space)
 ;   [rsp + 48] = Z
 
 distance_asm:
