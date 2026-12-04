@@ -50,8 +50,8 @@ int verify_results(size_t n, const double* Z_c, const double* Z_asm) {
 int main(void) {
     run_example_check();
 
-    // adjust 28 to 29 or 30 depende if system has sufficient RAM
-    int exponents[] = { 20, 24, 28 };
+    // adjust 20, 24, 26 depending on system's ram availability
+    int exponents[] = { 20, 24, 26 };
     int num_sizes = sizeof(exponents) / sizeof(exponents[0]);
 
     LARGE_INTEGER freq, start, end;
